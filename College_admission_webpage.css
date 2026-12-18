@@ -1,0 +1,278 @@
+
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+/* Header Section */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #15365c;
+    padding: 15px 8%;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-circle {
+    background-color: #f5c542;
+    color: #15365c;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.logo h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 10px;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #f5c542;
+}
+
+/* Welcome Section */
+.welcome-div {
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgba(10, 35, 65, 0.8), rgba(10, 35, 65, 0.8)),
+        url("https://images.unsplash.com/photo-1562774053-701939374585");
+    background-size: cover;
+    background-position: center;
+}
+
+.welcome-content {
+    width: 70%;
+}
+
+.welcome-content h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.welcome-content p {
+    font-size: 15px;
+    margin: 15px 0 25px;
+}
+
+.apply-button {
+    background-color: #f5c542;
+    color: #15365c;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.apply-button:hover {
+    background-color: #e4ae20;
+}
+
+/* Courses Section */
+.courses-div {
+    padding: 40px 8%;
+    text-align: center;
+    background-color: #f4f7fc;
+}
+
+.courses-div h2 {
+    color: #15365c;
+    font-weight: bold;
+}
+
+.courses-div > p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.course-card {
+    background-color: white;
+    width: 33.33%;
+    padding: 25px 20px;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px lightgray;
+    border-bottom: 3px solid #f5c542;
+}
+
+.course-card h1 {
+    font-size: 35px;
+}
+
+.course-card h4 {
+    color: #15365c;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.course-card p {
+    color: gray;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Admission Section */
+.admission-div {
+    padding: 40px 10%;
+    text-align: center;
+    background-color: #eaf1f9;
+}
+
+.admission-div h2 {
+    color: #15365c;
+    font-weight: bold;
+}
+
+.admission-div > p {
+    color: gray;
+    margin-bottom: 25px;
+}
+
+.form-card {
+    background-color: white;
+    width: 55%;
+    margin: auto;
+    padding: 25px;
+    text-align: left;
+    border-radius: 8px;
+    box-shadow: 0px 3px 10px lightgray;
+}
+
+.form-card label {
+    display: block;
+    margin-top: 10px;
+    color: #15365c;
+    font-size: 14px;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    outline: none;
+    border-color: #15365c;
+}
+
+.submit-div {
+    margin-top: 15px;
+}
+
+.submit-div input {
+    background-color: #15365c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-div input:hover {
+    background-color: #24517e;
+}
+
+/* Footer Section */
+.footer {
+    background-color: #15365c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.footer h4 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer p {
+    font-size: 12px;
+    margin: 5px;
+}
+
+.footer hr {
+    border-color: lightgray;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .welcome-content {
+        width: 90%;
+    }
+
+    .welcome-content h1 {
+        font-size: 25px;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+
+    .form-card {
+        width: 100%;
+    }
+}
