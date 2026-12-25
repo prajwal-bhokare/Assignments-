@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3fb;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.counter-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 520px;
+    padding: 36px 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.title {
+    font-size: 28px;
+    color: #111827;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.display-box {
+    background-color: #eaecef;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 26px;
+}
+
+#count {
+    font-size: 64px;
+    font-weight: bold;
+    color: black;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-decrement {
+    background-color: #d62828;
+}
+
+.btn-increment {
+    background-color: #21833a;
+}
+
+.btn-reset {
+    background-color: #6c757d;
+}
+
+@media screen and (max-width: 480px) {
+    .counter-card {
+        padding: 26px 18px;
+    }
+
+    .title {
+        font-size: 22px;
+    }
+
+    #count {
+        font-size: 52px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

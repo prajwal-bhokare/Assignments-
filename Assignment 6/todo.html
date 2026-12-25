@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Application</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+    <div class="todo-card">
+        <h1 class="title"><span>&#128203;</span> To-Do List</h1>
+
+        <!-- Input Form -->
+        <form id="taskForm" class="input-group">
+            <input type="text" id="taskInput" placeholder="Enter a task...">
+            <button type="submit" id="addTaskBtn">+ Add Task</button>
+        </form>
+
+        <p id="errorMsg" class="error-msg"></p>
+
+        <!-- Task Counters -->
+        <div class="stats-row">
+            <div class="stat-box stat-total">
+                &#9776; Total Tasks: <span id="totalTasks">0</span>
+            </div>
+            <div class="stat-box stat-completed">
+                &#10004; Completed: <span id="completedTasks">0</span>
+            </div>
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList" class="task-list"></ul>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+
+</html>
