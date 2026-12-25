@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Sunbeam Institute of Information Technology</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-circle">S</div>
+                <div>
+                    <h3>Sunbeam Infotech</h3>
+                    <p>Empowering Careers Through Technology</p>
+                </div>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="courses.html">Courses</a>
+                <a href="admission.html">Admission</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="login.html" class="nav-login">Login</a>
+                <a href="register.html" class="nav-register active">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Registration Card Section (extended from Day 04 Create_Account.html) -->
+    <main class="auth-section">
+        <div class="auth-card auth-card-wide">
+            <div class="auth-header">
+                <div class="auth-badge">S</div>
+                <h1>Create Account</h1>
+                <p>Register to get started with Sunbeam Institute</p>
+            </div>
+
+            <form action="login.html" method="get">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Mobile Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="interest">Interested Program</label>
+                    <select id="interest" name="interest">
+                        <option value="">-- Select Program (Optional) --</option>
+                        <option value="PGCP-AC">PGCP in Advanced Computing (AC)</option>
+                        <option value="PGCP-BDA">PGCP in Big Data Analytics (BDA)</option>
+                        <option value="PGCP-ESD">PGCP in Embedded Systems (ESD)</option>
+                        <option value="MERN">MERN Full-Stack Development</option>
+                        <option value="Java">Core &amp; Advanced Java</option>
+                        <option value="Pre-CAT">Pre-CAT Entrance Coaching</option>
+                        <option value="Internship">Industrial Internship Program</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" placeholder="Create password" minlength="6" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password *</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm password" minlength="6" required>
+                    </div>
+                </div>
+
+                <div class="auth-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" required> I agree to the terms and conditions.
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-navy auth-submit">Create Account</button>
+            </form>
+
+            <div class="auth-footer-text">
+                Already have an account? <a href="login.html">Login Here</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Sunbeam Institute of Information Technology</h4>
+                    <p>Empowering careers through technology since 1997. An authorized training center for C-DAC ACTS programs.</p>
+                    <p>Website: www.sunbeaminfo.com</p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="login.html">Login / Register</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact Details</h4>
+                    <p><strong>Pune:</strong> Plot No. R/2, Market Yard Road, Gultekdi, Pune - 411037</p>
+                    <p><strong>Karad:</strong> Mangalwar Peth, Near Railway Station Road, Karad</p>
+                    <p><strong>Phone:</strong> +91-8282829806</p>
+                    <p><strong>Email:</strong> siit@sunbeaminfo.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sunbeam Institute of Information Technology. All Rights Reserved. | Assignment 4 (HTML &amp; CSS)</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

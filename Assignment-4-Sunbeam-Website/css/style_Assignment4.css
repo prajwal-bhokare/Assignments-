@@ -1,0 +1,1032 @@
+/* =========================================================
+   Sunbeam Institute of Information Technology - Stylesheet
+   Assignment 4: Multi-Page Website (HTML & CSS)
+   Extended from Day 04 College Admission & Login Pages
+   ========================================================= */
+
+/* ---------- 1. Reset & Theme Colors ---------- */
+:root {
+    --navy: #15365c;
+    --navy-dark: #0f2744;
+    --navy-light: #24517e;
+    --gold: #f5c542;
+    --gold-dark: #e4ae20;
+    --bg-light: #f4f7fc;
+    --bg-blue: #eaf1f9;
+    --white: #ffffff;
+    --text-dark: #22303f;
+    --text-muted: #5a6a7a;
+    --border-color: #d6dfea;
+    --shadow: 0 4px 14px rgba(21, 54, 92, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--navy);
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* ---------- 2. Header & Navigation Bar ---------- */
+.header {
+    background-color: var(--navy);
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header-inner {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 14px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--white);
+}
+
+.logo-circle {
+    background-color: var(--gold);
+    color: var(--navy);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.logo h3 {
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.logo p {
+    font-size: 11px;
+    color: #d6e4f2;
+    letter-spacing: 0.3px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 6px 8px;
+    border-radius: 4px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--gold);
+}
+
+.navbar a.nav-login {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 6px 14px;
+    border-radius: 5px;
+}
+
+.navbar a.nav-login:hover,
+.navbar a.nav-login.active {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+.navbar a.nav-register {
+    background-color: var(--gold);
+    color: var(--navy);
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.navbar a.nav-register:hover,
+.navbar a.nav-register.active {
+    background-color: var(--gold-dark);
+    color: var(--navy);
+}
+
+/* ---------- 3. Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-gold {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+.btn-gold:hover {
+    background-color: var(--gold-dark);
+}
+
+.btn-navy {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.btn-navy:hover {
+    background-color: var(--navy-light);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.btn-outline:hover {
+    background-color: var(--white);
+    color: var(--navy);
+}
+
+.btn-outline-navy {
+    background-color: transparent;
+    color: var(--navy);
+    border: 1.5px solid var(--navy);
+    padding: 9px 18px;
+}
+
+.btn-outline-navy:hover {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.btn-small {
+    padding: 7px 14px;
+    font-size: 13px;
+}
+
+/* ---------- 4. Hero & Page Banners ---------- */
+.hero {
+    min-height: 440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 60px 20px;
+    background:
+        linear-gradient(135deg, rgba(15, 39, 68, 0.94), rgba(36, 81, 126, 0.9)),
+        repeating-linear-gradient(
+            45deg,
+            rgba(245, 197, 66, 0.05),
+            rgba(245, 197, 66, 0.05) 10px,
+            transparent 10px,
+            transparent 20px
+        );
+    border-bottom: 4px solid var(--gold);
+}
+
+.hero-content {
+    max-width: 780px;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: rgba(245, 197, 66, 0.18);
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #e1ebf5;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.page-banner {
+    background: linear-gradient(135deg, var(--navy-dark), var(--navy-light));
+    color: var(--white);
+    text-align: center;
+    padding: 52px 20px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.page-banner h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.page-banner p {
+    color: #d6e4f2;
+    font-size: 15px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* ---------- 5. Reusable Section Styling ---------- */
+.section {
+    padding: 60px 0;
+}
+
+.section-alt {
+    background-color: var(--bg-blue);
+}
+
+.section-white {
+    background-color: var(--white);
+}
+
+.section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 36px;
+}
+
+.section-header h2 {
+    color: var(--navy);
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.section-header p {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.section-divider {
+    width: 60px;
+    height: 4px;
+    background-color: var(--gold);
+    margin: 10px auto 14px;
+    border-radius: 2px;
+}
+
+/* ---------- 6. Highlights / Stats Strip ---------- */
+.stats-section {
+    background-color: var(--white);
+    padding: 36px 0;
+    box-shadow: 0 2px 8px rgba(21, 54, 92, 0.06);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.stat-box {
+    padding: 16px;
+}
+
+.stat-box h3 {
+    color: var(--navy);
+    font-size: 30px;
+    margin-bottom: 4px;
+}
+
+.stat-box p {
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ---------- 7. Card Grids ---------- */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 26px 22px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    border-bottom: 4px solid var(--gold);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(21, 54, 92, 0.14);
+}
+
+.card-icon {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.card h3,
+.card h4 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.card-center {
+    text-align: center;
+}
+
+.card-navy-top {
+    border-bottom: none;
+    border-top: 4px solid var(--navy);
+}
+
+/* ---------- 8. Course Cards (with Badges) ---------- */
+.course-jump-bar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.course-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 4px solid var(--gold);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(21, 54, 92, 0.15);
+}
+
+.course-img-box {
+    background-color: #f8fafd;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.course-img-box img {
+    height: 115px;
+    width: auto;
+    object-fit: contain;
+}
+
+.course-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.course-tag {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: var(--bg-blue);
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.course-body h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.course-body p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.course-meta {
+    list-style: none;
+    font-size: 13px;
+    color: var(--text-dark);
+    border-top: 1px solid var(--border-color);
+    padding-top: 12px;
+    margin-bottom: 16px;
+}
+
+.course-meta li {
+    margin-bottom: 4px;
+}
+
+/* ---------- 9. Comparison Table ---------- */
+.table-wrapper {
+    overflow-x: auto;
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.course-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    min-width: 650px;
+}
+
+.course-table thead {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.course-table th,
+.course-table td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.course-table tbody tr:hover {
+    background-color: var(--bg-light);
+}
+
+.course-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ---------- 10. About Page Layouts ---------- */
+.about-split {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.about-text h2 {
+    color: var(--navy);
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.about-text p {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.about-highlight-box {
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid var(--gold);
+    box-shadow: var(--shadow);
+}
+
+.about-highlight-box h3 {
+    color: var(--gold);
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+
+.about-highlight-box ul {
+    list-style: none;
+}
+
+.about-highlight-box li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 14px;
+}
+
+.about-highlight-box li:last-child {
+    border-bottom: none;
+}
+
+.timeline {
+    max-width: 780px;
+    margin: 0 auto;
+    border-left: 3px solid var(--navy);
+    padding-left: 24px;
+}
+
+.timeline-item {
+    position: relative;
+    background-color: var(--white);
+    padding: 18px 22px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 22px;
+    width: 14px;
+    height: 14px;
+    background-color: var(--gold);
+    border: 3px solid var(--navy);
+    border-radius: 50%;
+}
+
+.timeline-year {
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.timeline-item p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* ---------- 11. Admission & Contact Layouts ---------- */
+.step-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--navy);
+    color: var(--gold);
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+}
+
+.two-col-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.form-card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    border-top: 4px solid var(--navy);
+}
+
+.form-card h3 {
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--navy);
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--text-dark);
+    background-color: #fbfcfe;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(21, 54, 92, 0.12);
+    background-color: var(--white);
+}
+
+.radio-group {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    padding-top: 4px;
+}
+
+.radio-label {
+    display: flex !important;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500 !important;
+    color: var(--text-dark) !important;
+    margin-bottom: 0 !important;
+    cursor: pointer;
+}
+
+.radio-label input {
+    width: auto !important;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.info-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-box {
+    background-color: var(--white);
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--gold);
+}
+
+.info-box h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.info-box ul {
+    padding-left: 18px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.info-box li {
+    margin-bottom: 6px;
+}
+
+.info-box p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.campus-note {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.campus-note h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.campus-note p {
+    color: #dce7f3;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* ---------- 12. Call To Action Banner ---------- */
+.cta-banner {
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: var(--white);
+    text-align: center;
+    padding: 48px 20px;
+}
+
+.cta-banner h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cta-banner p {
+    color: #dce7f3;
+    margin-bottom: 24px;
+    font-size: 15px;
+}
+
+/* ---------- 13. Login & Registration Pages ---------- */
+.auth-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #eaf1f9 0%, #dce7f5 100%);
+}
+
+.auth-card {
+    background-color: var(--white);
+    width: 100%;
+    max-width: 460px;
+    padding: 36px 32px;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(21, 54, 92, 0.14);
+    border-top: 5px solid var(--gold);
+}
+
+.auth-card.auth-card-wide {
+    max-width: 540px;
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.auth-badge {
+    width: 52px;
+    height: 52px;
+    background-color: var(--navy);
+    color: var(--gold);
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 12px;
+}
+
+.auth-header h1 {
+    color: var(--navy);
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.auth-header p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.checkbox-label input {
+    width: auto;
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.auth-footer-text {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.auth-footer-text a {
+    color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-footer-text a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- 14. Footer ---------- */
+.footer {
+    background-color: var(--navy-dark);
+    color: #dce7f3;
+    padding-top: 44px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.2fr;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer h4 {
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 7px;
+}
+
+.footer-links a {
+    color: #dce7f3;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+    padding: 16px 0;
+    font-size: 13px;
+    color: #b7c8da;
+}
+
+/* ---------- 15. Responsive Design ---------- */
+@media screen and (max-width: 920px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-4,
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-split,
+    .two-col-layout,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 680px) {
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .page-banner h1 {
+        font-size: 26px;
+    }
+
+    .grid-2,
+    .grid-3,
+    .grid-4,
+    .stats-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card,
+    .auth-card {
+        padding: 24px 18px;
+    }
+}

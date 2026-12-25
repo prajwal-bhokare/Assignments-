@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission | Sunbeam Institute of Information Technology</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-circle">S</div>
+                <div>
+                    <h3>Sunbeam Infotech</h3>
+                    <p>Empowering Careers Through Technology</p>
+                </div>
+            </a>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="courses.html">Courses</a>
+                <a href="admission.html" class="active">Admission</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="login.html" class="nav-login">Login</a>
+                <a href="register.html" class="nav-register">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+                <h1>Admission</h1>
+                <p>Start your application process for upcoming C-DAC, modular, and internship batches.</p>
+            </div>
+        </section>
+
+        <!-- Admission Process Steps -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Simple 4-Step Admission Process</h2>
+                    <div class="section-divider"></div>
+                    <p>Follow these easy steps to enroll at Sunbeam Institute.</p>
+                </div>
+
+                <div class="grid-4">
+                    <div class="card card-center">
+                        <div class="step-number">1</div>
+                        <h4>Choose a Course</h4>
+                        <p>Explore our courses page and select the program that fits your career goal.</p>
+                    </div>
+
+                    <div class="card card-center">
+                        <div class="step-number">2</div>
+                        <h4>Submit Enquiry</h4>
+                        <p>Fill out the admission enquiry form below with your accurate contact details.</p>
+                    </div>
+
+                    <div class="card card-center">
+                        <div class="step-number">3</div>
+                        <h4>Counselling Call</h4>
+                        <p>Our team guides you about batch schedules, fees, and eligibility criteria.</p>
+                    </div>
+
+                    <div class="card card-center">
+                        <div class="step-number">4</div>
+                        <h4>Confirm Seat</h4>
+                        <p>Complete registration and document verification to begin your learning journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission Form & Sidebar Info -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="two-col-layout">
+
+                    <!-- Form Card -->
+                    <div class="form-card">
+                        <h3>Admission Enquiry Form</h3>
+                        <p class="form-subtitle">Extended from our Day 04 Admission Form. Please fill in all required fields.</p>
+
+                        <form action="#" method="post">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullname">Full Name *</label>
+                                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="dob">Date of Birth</label>
+                                    <input type="date" id="dob" name="dob">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Gender</label>
+                                <div class="radio-group">
+                                    <label class="radio-label"><input type="radio" name="gender" value="Male"> Male</label>
+                                    <label class="radio-label"><input type="radio" name="gender" value="Female"> Female</label>
+                                    <label class="radio-label"><input type="radio" name="gender" value="Other"> Other</label>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="qualification">Highest Qualification *</label>
+                                    <select id="qualification" name="qualification" required>
+                                        <option value="">-- Select Qualification --</option>
+                                        <option value="BE/BTech">BE / B.Tech</option>
+                                        <option value="MCA/MCS">MCA / MCS / M.Sc (CS/IT)</option>
+                                        <option value="BCA/BCS">BCA / BCS / B.Sc (CS/IT)</option>
+                                        <option value="Diploma">Diploma in Engineering</option>
+                                        <option value="Other">Other Graduate</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="campus">Preferred Campus *</label>
+                                    <select id="campus" name="campus" required>
+                                        <option value="">-- Select Campus --</option>
+                                        <option value="Pune">Pune (Market Yard / Gultekdi)</option>
+                                        <option value="Karad">Karad (Mangalwar Peth)</option>
+                                        <option value="Online">Online Mode</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="course">Select Course *</label>
+                                <select id="course" name="course" required>
+                                    <option value="">-- Select a Course --</option>
+                                    <option value="PGCP-AC">PGCP in Advanced Computing (AC)</option>
+                                    <option value="PGCP-BDA">PGCP in Big Data Analytics (BDA)</option>
+                                    <option value="PGCP-ESD">PGCP in Embedded Systems (ESD)</option>
+                                    <option value="PGCP-ITISS">PGCP in ITISS</option>
+                                    <option value="PGCP-MC">PGCP in Mobile Computing (MC)</option>
+                                    <option value="MERN">MERN Full-Stack Development</option>
+                                    <option value="Java">Core &amp; Advanced Java</option>
+                                    <option value="CPP-DS">C++ &amp; Data Structures</option>
+                                    <option value="Pre-CAT">Pre-CAT Entrance Coaching</option>
+                                    <option value="Internship">Industrial Internship Program</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="address">Permanent Address *</label>
+                                <textarea id="address" name="address" rows="3" placeholder="Enter your full address with city and pin code" required></textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-navy">Submit Enquiry</button>
+                                <button type="reset" class="btn btn-outline-navy">Clear Form</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Side Info Panel -->
+                    <aside class="info-panel">
+                        <div class="info-box">
+                            <h3>General Eligibility</h3>
+                            <ul>
+                                <li>Graduate in Engineering (BE / B.Tech) or equivalent.</li>
+                                <li>MCA / M.Sc / BCA / BCS students for relevant programs.</li>
+                                <li>C-CAT qualification required for C-DAC PGCP admissions.</li>
+                                <li>Basic programming knowledge is helpful for modular courses.</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-box">
+                            <h3>Documents Required</h3>
+                            <ul>
+                                <li>10th &amp; 12th Marksheet (Photocopy)</li>
+                                <li>Graduation Marksheet / Provisional Certificate</li>
+                                <li>Government ID Proof (Aadhaar / PAN)</li>
+                                <li>2 Recent Passport-Size Photographs</li>
+                            </ul>
+                        </div>
+
+                        <div class="campus-note">
+                            <h3>Need Admission Help?</h3>
+                            <p>Call our helpline for batch timings, syllabus, and fee details.</p>
+                            <p><strong>Phone:</strong> +91-8282829806</p>
+                            <p><strong>Email:</strong> siit@sunbeaminfo.com</p>
+                            <p><strong>Timings:</strong> Mon – Sat, 9:00 AM to 6:30 PM</p>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Sunbeam Institute of Information Technology</h4>
+                    <p>Empowering careers through technology since 1997. An authorized training center for C-DAC ACTS programs.</p>
+                    <p>Website: www.sunbeaminfo.com</p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="login.html">Login / Register</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact Details</h4>
+                    <p><strong>Pune:</strong> Plot No. R/2, Market Yard Road, Gultekdi, Pune - 411037</p>
+                    <p><strong>Karad:</strong> Mangalwar Peth, Near Railway Station Road, Karad</p>
+                    <p><strong>Phone:</strong> +91-8282829806</p>
+                    <p><strong>Email:</strong> siit@sunbeaminfo.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sunbeam Institute of Information Technology. All Rights Reserved. | Assignment 4 (HTML &amp; CSS)</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
